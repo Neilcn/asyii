@@ -1,3 +1,4 @@
+/* asyii v20261204b dynamic-price+utm */
 (function () {
   'use strict';
   var DC = document;
