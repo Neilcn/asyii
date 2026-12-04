@@ -1,3 +1,4 @@
+/* ASYII_DYNAMIC_PRICE_V3 */
 /* asyii v20261204b dynamic-price+utm */
 (function () {
   'use strict';
