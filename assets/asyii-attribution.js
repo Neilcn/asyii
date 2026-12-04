@@ -256,3 +256,17 @@
         .catch(function () { /* keep static price */ });
     });
   } catch (e) {}
+
+
+  // ---- global fallback: UTM on every /products/ link lacking one ----
+  try {
+    var campaign = 'blog-' + (location.pathname.split('/blogs/')[1] || 'page').split('/').pop();
+    var allProductLinks = DC.querySelectorAll('a[href*="/products/"]');
+    allProductLinks.forEach(function (a) {
+      var href = a.getAttribute('href') || '';
+      if (href.indexOf('utm_') !== -1) return;
+      var handle = (href.split('/products/')[1] || '').split(/[?#]/)[0];
+      if (!handle) return;
+      a.setAttribute('href', buildUrl(href, campaign, handle));
+    });
+  } catch (e) {}
