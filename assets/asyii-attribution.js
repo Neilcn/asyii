@@ -224,3 +224,35 @@
       .catch(function () { /* keep static card as fallback */ });
   });
 })();
+
+
+  // ---- Morning Refill carousel cards (.mr-card): UTM + live price (current market) ----
+  try {
+    var mrCards = DC.querySelectorAll('a.mr-card');
+    mrCards.forEach(function (card) {
+      if (card.dataset.asyiiLivePrice) return;
+      card.dataset.asyiiLivePrice = '1';
+      var link = card.getAttribute('href') || '';
+      var handle = (link.split('/products/')[1] || '').split(/[?#]/)[0];
+      if (!handle) return;
+      var campaign = 'blog-' + (location.pathname.split('/blogs/')[1] || 'article').split('/').pop();
+      card.setAttribute('href', buildUrl(link, campaign, handle));
+      fetch('/products/' + encodeURIComponent(handle) + '.js', { headers: { 'Accept': 'application/json' } })
+        .then(function (r) { return r.ok ? r.json() : null; })
+        .then(function (d) {
+          if (!d || d.price == null) return;
+          var cur = (d.currency) || (window.Shopify && Shopify.currency && Shopify.currency.active) || 'GBP';
+          var pe = card.querySelector('.mr-pp');
+          if (!pe) return;
+          pe.textContent = '';
+          if (d.compare_at_price && d.compare_at_price > d.price) {
+            var s = DC.createElement('s');
+            s.style.cssText = 'margin-right:8px;opacity:.6';
+            s.textContent = money(d.compare_at_price, cur);
+            pe.appendChild(s);
+          }
+          pe.appendChild(DC.createTextNode(money(d.price, cur)));
+        })
+        .catch(function () { /* keep static price */ });
+    });
+  } catch (e) {}
