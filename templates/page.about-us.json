@@ -63,7 +63,7 @@
         "text_zLxyLq": {
           "type": "text",
           "settings": {
-            "text": "<h1><strong>Oh Hi, We're ASYII</strong></h1>",
+            "text": "<h1><strong>Oh Hi, We're ASYII</strong></h1><p><em>Silk made to be felt, not just seen</em></p>",
             "width": "fit-content",
             "max_width": "normal",
             "alignment": "left",
@@ -129,7 +129,7 @@
           "type": "text",
           "name": "t:names.text",
           "settings": {
-            "text": "<p><strong>ASYII /əˈsiː/ was born from a need for gentle comfort.</strong></p><p>One of our founders has sensitive skin – scarves always left her red and irritated. Then she found a silk scarf her mother gave her years ago, before she left for design school in Europe.</p><p>Putting it on changed everything. Light, breathable, soft as a second skin. No itching. No discomfort. Just pure comfort – and with it, the quiet feeling of her mother's care, wrapped around her.</p><p>That moment became ASYII.</p>",
+            "text": "<p><strong>ASYII /əˈsiː/ was born from a need for gentle comfort.</strong></p><p>One of our founders has sensitive skin — scarves left her red and irritated, until she found a silk scarf her mother had given her years earlier. Light, breathable, soft as a second skin. No itching, no discomfort. Just the quiet feeling of being cared for, wrapped around her.</p><p>We later learned why: real silk is <a href=\"/blogs/asyii-diaries/silk-vs-satin-whats-the-difference-and-which-to-buy\">nothing like satin</a> — the difference is in the fibre, and you can feel it.</p><p>That moment became ASYII. We make silk accessories for the same feeling — considered, beautifully made, and meant to be worn every day, not saved for best.</p>",
             "width": "100%",
             "max_width": "normal",
             "alignment": "left",
@@ -278,7 +278,7 @@
                 "text_Byh99g": {
                   "type": "text",
                   "settings": {
-                    "text": "<p>Ana was one of those people. A woman of grace and grit who quietly inspired our founders during their years in London. She had a way of turning doubt into growth, and ordinary days into something meaningful. She often introduced our founder as both her friend and her 'adoptive' daughter – a gift of belonging we carry with us still.</p><p>That spirit – her quiet confidence, her intent to live deeply – became the heart of ASYII. In her honour, we named our guiding muse 'Ana'.</p><p>She represents every woman who chooses to move at her own rhythm, to find beauty in simplicity, and to dress with purpose. The quiet voice within that whispers: pause, breathe, choose joy.</p><p>We believe that spirit lives in you, too.</p>",
+                    "text": "<p>Ana was one of those people. A woman of grace and grit who quietly inspired our founders in their early years. She had a way of turning doubt into growth, and ordinary days into something meaningful. She often introduced our founder as both her friend and her 'adoptive' daughter – a gift of belonging we carry with us still.</p><p>In her honour, we named our guiding muse 'Ana'. She represents every woman who chooses to move at her own rhythm, to find beauty in simplicity, and to dress with purpose. That same spirit lives in our <a href=\"/blogs/asyii-threads/morning-refill\">Diary pages</a> — small rituals for a life lived deliberately.</p><p>The quiet voice within that whispers: pause, breathe, choose joy. We believe that spirit lives in you, too.</p>",
                     "width": "100%",
                     "max_width": "normal",
                     "alignment": "left",
@@ -386,7 +386,7 @@
               "type": "text",
               "name": "t:names.text",
               "settings": {
-                "text": "<h3>Explore the occasions</h3>",
+                "text": "<h3>Silk for every kind of day.</h3>",
                 "width": "fit-content",
                 "max_width": "normal",
                 "alignment": "left",
@@ -481,17 +481,17 @@
       "block_order": [
         "group_trt4VE"
       ],
-      "disabled": true,
       "name": "t:names.collections_carousel",
       "settings": {
         "collection_list": [
           "for-the-celebrations",
           "for-the-wedding-moments",
-          "for-the-ones-you-love"
+          "for-the-ones-you-love",
+          "for-the-little-treats"
         ],
         "layout_type": "bento",
         "carousel_on_mobile": false,
-        "columns": 3,
+        "columns": 4,
         "mobile_columns": "2",
         "mobile_card_size": "44cqw",
         "columns_gap": 8,
@@ -514,7 +514,7 @@
           "type": "text",
           "name": "t:names.text",
           "settings": {
-            "text": "<p><strong>Discover Your Rhythm. Explore the Chapters.</strong></p><p>Each season, we explore a new chapter of this intention through our collections – companions for a life lived by design, not by default.</p><p></p>",
+            "text": "<p><strong>Discover Your Rhythm. Explore the Chapters.</strong></p><p>Each season, we explore a new chapter of intention through our collections — companions for a life lived deliberately, not by default.</p>",
             "width": "fit-content",
             "max_width": "normal",
             "alignment": "left",
@@ -694,7 +694,7 @@
                 "text_GaRhcX": {
                   "type": "text",
                   "settings": {
-                    "text": "<p>Founded by women, driven by empathy, excellence and integrity. We create silk scarves that are like a quiet hug – celebrating beauty and meaningful connection.</p>",
+                    "text": "<p>Independent in design, female-founded, and driven by empathy and integrity. We create silk accessories that are like a quiet hug – celebrating beauty and meaningful connection. Discover <a href=\"/blogs/asyii-threads/wearable-galleries-the-botanical-and-artistic-inspiration-behind-our-prints\">where our prints come from</a>.</p>",
                     "width": "100%",
                     "max_width": "normal",
                     "alignment": "center",
@@ -833,7 +833,7 @@
                 "text_tgHK7x": {
                   "type": "text",
                   "settings": {
-                    "text": "<p>Oeko-Tex® certified silk, ethically made in Intertek-verified facilities. Gentle on your skin, kind to the earth. Hand wash to keep your scarf a lasting companion.<br/></p>",
+                    "text": "<p>OEKO-TEX® certified silk — tested and trusted, gentle on your skin and kinder to the earth. Each piece is given the finish that suits it best, from soft rolled edges to fringed details and twilly finishes: <a href=\"/blogs/asyii-diaries/quiet-luxury-gift\">considered finishing</a> you notice up close. Hand wash to keep your scarf a lasting companion.</p>",
                     "width": "100%",
                     "max_width": "normal",
                     "alignment": "center",
@@ -972,7 +972,7 @@
                 "text_NUTHfy": {
                   "type": "text",
                   "settings": {
-                    "text": "<p>Designed for life's beautiful moments, our scarves bring subtle elegance to any look. Explore our collections and find the piece that speaks to your story—join us in wearing something that feels as good as it looks.</p>",
+                    "text": "<p>Made for life's beautiful moments, our scarves bring subtle elegance to any look. Start with our <a href=\"/blogs/asyii-diaries/the-silk-gifting-edit-thoughtful-presents-for-every-occasion\">gifting edit</a>, explore the <a href=\"/collections/all\">collections</a>, and learn <a href=\"/blogs/asyii-diaries/the-art-of-keeping-silk-a-care-guide-for-the-thoughtful-wearer\">how to care for silk</a>.</p>",
                     "width": "100%",
                     "max_width": "normal",
                     "alignment": "center",
