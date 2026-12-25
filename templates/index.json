@@ -816,7 +816,7 @@
               "type": "_product-list-text",
               "name": "t:names.collection_title",
               "settings": {
-                "text": "<h3>Shop New In</h3>",
+                "text": "<h3>Coming Soon...</h3>",
                 "width": "fit-content",
                 "max_width": "normal",
                 "alignment": "left",
